@@ -1,0 +1,44 @@
+.difficulty-modal .modal-content {
+  background: #fff;
+  border: 4px solid #ffcc80;
+  border-radius: 20px;
+  padding: 30px 40px;
+  width: 320px;
+  color: #ff6f00;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.difficulty-btn {
+  width: 200px;
+  font-weight: bold;
+  font-size: 18px;
+  padding: 10px;
+  border-radius: 10px;
+  border: 2px solid #ff6f00;
+  color: black;
+  transition: background-color 0.3s ease;
+}
+
+.difficulty-btn.easy {
+  background-color: #ff6f00;
+}
+
+.difficulty-btn.medium {
+  background-color: #ff6f00;
+}
+
+.difficulty-btn.hard {
+  background-color: #ff6f00;
+}
+
+.difficulty-btn.easy:hover {
+  background-color: rgb(83, 165, 83);
+}
+
+.difficulty-btn.medium:hover {
+  background-color: #bdaa05;
+}
+
+.difficulty-btn.hard:hover {
+  background-color: rgb(185, 115, 115);
+}

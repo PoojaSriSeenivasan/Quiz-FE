@@ -1,0 +1,17 @@
+.admin-dashboard {
+  display: flex;
+  /* height: 100vh; Full screen height */
+  overflow: hidden;
+}
+
+.left-panel, .right-panel {
+  width: 50%;
+  overflow-y: auto;
+  padding: 20px;
+  box-sizing: border-box;
+  border-right: 1px solid #ddd;
+}
+
+.right-panel {
+  border-right: none;
+}

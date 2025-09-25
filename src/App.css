@@ -1,0 +1,108 @@
+/* Base layout fix to ensure scrolling works */
+html, body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  min-height: 100vh;
+  overflow-x: hidden;
+  overflow-y: auto;
+  font-family: 'Arial', sans-serif;
+ 
+}
+
+
+
+/* Home banner */
+.hero-section {
+  padding: 60px 0;
+  background: #fff;
+  /* Removed min-height: 100vh to allow scroll */
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: black;
+}
+
+.title {
+  font-size: 3rem;
+  font-weight: 800;
+  color: black;
+  margin-bottom: 20px;
+}
+
+.description {
+  font-size: 1rem;
+  color: black;
+  margin-bottom: 30px;
+}
+
+.get-started-btn {
+  padding: 12px 30px;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 30px;
+  background-color: #ff6600;
+  border: 4px solid #ff6600;
+  transition: 0.3s ease;
+}
+
+.get-started-btn:hover {
+  background-color: #e65c00;
+  transform: scale(1.05);
+}
+
+.kids-image {
+  max-width: 100%;
+  border-radius: 20px;
+}
+
+
+/* Banner 2 */
+.features-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 40px 20px;
+  background-color: #fffdf5;
+  gap: 30px;
+}
+
+.feature-box {
+  width: 200px;
+  text-align: center;
+  padding: 20px 10px;
+  border: 2px dashed;
+  border-radius: 30px;
+  background-color: #ffffff;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.feature-box:hover {
+  transform: scale(1.05);
+}
+
+/* .image-wrapper {
+  width: 120px;
+  height: 120px;
+  margin: 0 auto 15px;
+  clip-path: path("M60 0 C90 0, 120 30, 120 60 C120 90, 90 120, 60 120 C30 120, 0 90, 0 60 C0 30, 30 0, 60 0 Z");
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+.image-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+} */
+
+.feature-box h4 {
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  font-size: 18px;
+  margin-top: 10px;
+}
+

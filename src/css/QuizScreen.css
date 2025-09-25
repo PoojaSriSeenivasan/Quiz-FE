@@ -1,0 +1,160 @@
+
+.quiz-category {
+  text-align: center;
+  font-size: 38px;
+  color:#ff6f00;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.quiz-question-list {
+  list-style: none;
+  padding: 0;
+}
+
+.quiz-container h4{
+  color: black;
+  margin-left: 90px;
+  
+}
+
+.quiz-container h2{
+  text-align: center;
+  color: black;
+}
+
+.quiz-container{
+margin-left: 50px;
+margin-right: 50px;
+height: 450px;
+  margin-bottom: 10px;
+  margin-top: 70px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+ border: 4px solid #ffcc80;
+}
+.quiz-question {
+  font-size: 20px;
+  font-weight: bold;
+  color: black;
+  margin-bottom: 15px;
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  align-items: center;
+}
+
+
+.option-btn{
+  border: 4px solid #ffcc80;
+
+  border-radius: 12px;
+  padding: 12px 25px;
+  font-weight: bold;
+  cursor: pointer;
+  color: black;
+  transition: 0.3s;
+  font-size: 16px;
+ 
+  width: 80%; /* or 300px for fixed width */
+  text-align: left;
+
+
+}
+
+/* .option-btn:hover {
+  background-color: #e9a949;
+} */
+
+.option-btn.selected {
+  background-color: lightgreen;
+  border-color: green;
+  /* transform: scale(1.05); */
+}
+
+.option-label {
+  font-weight: bold;
+  margin-right: 8px;
+}
+
+.quiz-submit-container {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.quiz-submit-btn {
+  background-color:#ff6f00;
+  color: white;
+  padding: 10px 30px;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  margin-left: 150px;
+  margin-bottom: 10px;
+}
+
+.quiz-next-btn {
+  background-color:#ff6f00;
+  color: white;
+  padding: 10px 30px;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  margin-left: 1000px;
+  margin-bottom: 10px;
+}
+
+.quiz-submit-btn:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+/* Difficulty Modal Styles */
+.difficulty-modal .modal-content {
+background: #fff;
+  border: 4px solid #ffcc80;
+  border-radius: 20px;
+  padding: 30px 40px;
+  width: 320px;
+  color: #ff6f00;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.difficulty-btn {
+  width: 200px;
+  font-weight: bold;
+  font-size: 18px;
+  padding: 10px;
+  border-radius: 10px;
+  border: 2px solid  #ff6f00;
+  color: black;
+}
+
+.difficulty-btn.easy {
+  background-color:  #ff6f00;
+}
+
+.difficulty-btn.medium {
+  background-color:  #ff6f00;
+}
+
+.difficulty-btn.hard {
+  background-color:  #ff6f00;
+}
+
+.difficulty-btn.easy:hover{
+    background-color: rgb(83, 165, 83);
+}
+
+.difficulty-btn.medium:hover{
+    background-color: #bdaa05;
+}
+
+.difficulty-btn.hard:hover{
+    background-color: rgb(185, 115, 115);
+}
